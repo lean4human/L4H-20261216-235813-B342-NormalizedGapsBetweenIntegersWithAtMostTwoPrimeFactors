@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235813-B342-NormalizedGapsBetweenIntegersWithAtMostTwoPrimeFactors",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b642fd3dbab2a816c60756248541c27266b3af1bf9329b5bce47911b56b18fba",
+      "source": {
+        "revision": "012130a387ed674e4aaff6599f9f152bde33e17a",
+        "path": "README.md",
+        "sha256": "667354c39dbff4427fd473320a0c25e1f395750f1f7781d53d16e3d6797ac862",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Item 1.4 (Va99), transcribed in the statement of Erdős Problems 1139 immediately above its source citation.",
+        "prior_credit": "Paul Erdős is credited for the question indexed as Va99 item 1.4. Bruce Lee’s later Lean formalization establishes the full assertion for prime factors counted with multiplicity."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $1=u_1<u_2<\\cdots$ enumerate, in increasing order, the positive integers with at most two prime factors counted with multiplicity. Is it true that\n$$\\limsup_{k\\to\\infty}\\frac{u_{k+1}-u_k}{\\log k}=+\\infty\\,?$$",
+          "title": "Erdős Problem 1139 on normalized gaps between integers with at most two prime factors",
+          "value": "Formalizing this question fixes the increasing sequence of one, primes, and products of two primes, including prime squares. It specifies that gaps are normalized by the logarithm of the index and asks whether the normalized gaps are arbitrarily large at arbitrarily late indices."
+        },
+        "zh": {
+          "statement": "将质因子按重数计算后至多有两个质因子的所有正整数，按递增顺序记为 $1=u_1<u_2<\\cdots$。是否有\n$$\\limsup_{k\\to\\infty}\\frac{u_{k+1}-u_k}{\\log k}=+\\infty\\,?$$",
+          "title": "埃尔德什第 1139 题：至多有两个质因子的整数的归一化间隔",
+          "value": "形式化明确了递增数列由一、质数和两个质数的乘积组成，其中包括质数的平方。它用序号的自然对数归一化间隔，并询问在任意靠后的序号处是否仍能找到任意大的归一化间隔。"
+        }
+      }
+    }
+  }
 }
